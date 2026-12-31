@@ -1,0 +1,31 @@
+name: gastos
+description: "Gastos — Offline-first outing utility for cash tracking, shopping lists, restaurant orders, unit price comparison, and cost per use."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+  intl: ^0.20.2
+  shared_preferences: ^2.5.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.14.3
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/icon/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/icon/gastos_icon.png"
+  adaptive_icon_background: "#FFF1F2"
+  adaptive_icon_foreground: "assets/icon/gastos_icon.png"
